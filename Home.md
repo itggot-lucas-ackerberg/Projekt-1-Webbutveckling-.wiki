@@ -1,7 +1,7 @@
 # 2018-01-19
 
 ## Vad har jag gjort idag?
-Jag har laddat upp min bild på grid-layouten för startsidan
+Jag har laddat upp min bild på grid-layouten för startsidan, vi har lärt oss grunderna för github och hur vi kommer använda det för detta projektet
 
 ## Vad har du lärt dig/vad va svårt?
 
