@@ -1,3 +1,16 @@
+# 2018-02-02
+
+## Vad har jag gjort idag?
+Jag har lagt in min logga till sidan och börjat med välkomssidan, har fått info om hamburgarmenyn och hur vi ska göra den. 
+
+## Vad har du lärt dig/vad va svårt?
+
+Har lärt om mig grejer som har hade glömt av som att man inte ska ha komma när man gör en border och lägger in färger, etc.
+
+## Vad ska du göra nästa gång?
+
+Jag ska försöka göra klart starthemsidan och göra en hamburgarmeny.
+
 # 2018-01-26
 
 ## Vad har jag gjort idag?
