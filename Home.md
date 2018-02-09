@@ -1,3 +1,16 @@
+# 2018-02-09
+
+## Vad har jag gjort idag?
+Jag har ändrat loggan till min sida då jag var tvungrn att ändra mitt grid oxå. Jag kan nu bläddra längre ner på sidan än tänkt från första början också.
+
+## Vad har du lärt dig/vad va svårt?
+
+Jag försöker komma ihåg hur hamburgarmenyn fungerar och hur jag ska implementera den på sidan. Jag inser nu också att min sida inte än så länge inte har några bilder. Den ser väldigt grön och tråkig ut på startsidan förutom loggan då.
+
+## Vad ska du göra nästa gång?
+
+Jag ska försöka göra klart starthemsidan helt och göra klart hamburgarmenyn helt då jag började på båda pch är 90% klar med startsidan och kanske 10% klar med hamburgarmenyn.
+
 # 2018-02-02
 
 ## Vad har jag gjort idag?
