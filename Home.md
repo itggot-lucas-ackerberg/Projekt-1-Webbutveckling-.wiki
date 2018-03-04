@@ -1,3 +1,16 @@
+# 2018-03-02
+
+## Vad har jag gjort idag?
+Jag har försökt göra klart min hamburgarmeny.
+
+## Vad har du lärt dig/vad va svårt?
+
+Jag försöker komma ihåg hur hamburgarmenyn fungerar och hur jag ska implementera den på sidan. Har gjort klar halva, men jag ville ha ett grid i min hamburgarmeny så jag va tvungen att använda mig av transform när jag ska flytta hamburgarmenyn åt sidan när jag klickar bort den. 
+
+## Vad ska du göra nästa gång?
+
+Jag ska göra klart hemsidan helt tills på torsdag så jag ska göra så mycket jag kan.
+
 # 2018-02-09
 
 ## Vad har jag gjort idag?
