@@ -1,4 +1,4 @@
-# 2018-03-02
+# 2018-03-07
 
 ## Vad har jag gjort idag?
 Jag har gjort klar hemsidan +- några buggar här och där
