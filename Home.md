@@ -1,6 +1,20 @@
 # 2018-03-02
 
 ## Vad har jag gjort idag?
+Jag har gjort klar hemsidan +- några buggar här och där
+
+## Vad har du lärt dig/vad va svårt?
+
+Min sida/grid ändrar på sig och har blivit mer långt än va det va innan. På grund av detta så har mona bilder också fått konstiga mått men det är något jag inte har tid att ändra nu. För mig personligen så var det svårt att sätta sig in i javascript och hamburgarmenyn då jag inte var där när genomgången var men jag lyckades ändå. Jag är nöjd med sidan overall. 
+
+## Vad ska du göra nästa gång?
+Absolut ingenting med detta projektet för jag är klar med detta projektet
+
+Jag ska göra klart hemsidan helt tills på torsdag så jag ska göra så mycket jag kan.
+
+# 2018-03-02
+
+## Vad har jag gjort idag?
 Jag har försökt göra klart min hamburgarmeny.
 
 ## Vad har du lärt dig/vad va svårt?
