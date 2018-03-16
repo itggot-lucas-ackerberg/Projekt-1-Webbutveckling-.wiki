@@ -1,3 +1,16 @@
+# 2018-03-16
+
+## Vad har jag gjort idag?
+Jag har gjort klar indenteringsraderna och jag har påbörjat stasis.
+
+## Vad har du lärt dig/vad va svårt?
+
+Min sida är dåligt uppbyggd på det sättet att det är svårt att få in i stasis och jag måste bygga och flytta på grejer för att det ska funka.
+
+## Vad ska du göra nästa gång?
+tydligen så är jag inte klar med detta projekt så jag kommer att fortsätta med de grejer jag har kvar för att nå dom högre betygen.
+
+
 # 2018-03-07
 
 ## Vad har jag gjort idag?
